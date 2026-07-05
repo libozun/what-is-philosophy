@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>系统哲学框架：时间轴、主题轴与人物详卡</title>
+    <link rel="stylesheet" href="../assets/course.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Philosophy Framework 0002</p>
+          <h1>系统哲学框架：时间轴、主题轴与人物详卡</h1>
+          <p class="lead">这一版结合 <a href="https://github.com/HussainAther/awesome-philosophy" target="_blank" rel="noreferrer">awesome-philosophy</a> 的主题书目结构，把哲学学习从单一时间线升级成四条轴：时间轴、主题轴、论证轴、行动轴。读哲学，不是背名字，而是看每个人如何压缩问题、建立概念、推出命题并面对反例。</p>
+        </div>
+        <aside class="hero-panel">
+          <h2>使用方式</h2>
+          <ol>
+            <li>先按时间轴看问题如何演化。</li>
+            <li>再按主题筛选人物和传统。</li>
+            <li>最后用论证评价拆概念、命题、前提和结论。</li>
+          </ol>
+        </aside>
+      </header>
+
+      <section class="section" aria-labelledby="axis-title">
+        <h2 id="axis-title">四条学习轴</h2>
+        <div class="map-grid" data-axis-root></div>
+      </section>
+
+      <section class="section" aria-labelledby="topic-title">
+        <h2 id="topic-title">主题轴：从 awesome-philosophy 抽出的学习分区</h2>
+        <div class="question-grid" data-topic-root></div>
+      </section>
+
+      <section class="section" aria-labelledby="timeline-title">
+        <h2 id="timeline-title">时间轴与重点人物详卡</h2>
+        <div class="controls" aria-label="时间轴筛选">
+          <input class="search" data-search type="search" placeholder="搜索人物、作品、观点或问题">
+          <div class="filter-row">
+            <span class="count-pill" data-count>0 / 0 个节点</span>
+            <button class="filter-button is-active" type="button" data-filter="all">全部</button>
+            <button class="filter-button" type="button" data-filter="china">中国</button>
+            <button class="filter-button" type="button" data-filter="india">印度</button>
+            <button class="filter-button" type="button" data-filter="greek">希腊罗马</button>
+            <button class="filter-button" type="button" data-filter="islam">伊斯兰与经院</button>
+            <button class="filter-button" type="button" data-filter="modern">近现代</button>
+            <button class="filter-button" type="button" data-filter="global">当代全球</button>
+          </div>
+        </div>
+        <div class="timeline" data-timeline-root></div>
+      </section>
+
+      <section class="section" aria-labelledby="method-title">
+        <h2 id="method-title">读每个哲学家的固定模板</h2>
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th>步骤</th>
+              <th>你要问的问题</th>
+              <th>输出结果</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>概念</td>
+              <td>他重新定义了哪些词？这些词和日常理解有什么差别？</td>
+              <td>列出 3-5 个核心概念。</td>
+            </tr>
+            <tr>
+              <td>命题</td>
+              <td>他最核心、最可争辩的一句话是什么？</td>
+              <td>压缩成一句可以被反驳的主张。</td>
+            </tr>
+            <tr>
+              <td>前提</td>
+              <td>这个主张依赖哪些事实判断、价值判断或概念区分？</td>
+              <td>列出 2-3 个前提。</td>
+            </tr>
+            <tr>
+              <td>结论</td>
+              <td>如果前提成立，他要你接受什么判断或行动？</td>
+              <td>写出理论结论和现实行动结论。</td>
+            </tr>
+            <tr>
+              <td>反例</td>
+              <td>什么案例会让他的理论尴尬？</td>
+              <td>构造一个具体案例，而不是泛泛质疑。</td>
+            </tr>
+            <tr>
+              <td>条件</td>
+              <td>这个理论成立的必要条件和充分条件是什么？</td>
+              <td>区分“没有它不行”和“有了它就够”。</td>
+            </tr>
+            <tr>
+              <td>检验</td>
+              <td>能否用归谬、类比或思想实验检验它？</td>
+              <td>形成一段可复述的论证评价。</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">主要来源</h2>
+        <ul class="sources">
+          <li><a href="https://github.com/HussainAther/awesome-philosophy" target="_blank" rel="noreferrer">HussainAther/awesome-philosophy</a></li>
+          <li><a href="https://plato.stanford.edu/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy</a></li>
+          <li><a href="https://iep.utm.edu/" target="_blank" rel="noreferrer">Internet Encyclopedia of Philosophy</a></li>
+          <li><a href="https://oyc.yale.edu/philosophy/phil-181" target="_blank" rel="noreferrer">Yale Open Courses: Philosophy and the Science of Human Nature</a></li>
+          <li><a href="https://oyc.yale.edu/political-science/plsc-114" target="_blank" rel="noreferrer">Yale Open Courses: Introduction to Political Philosophy</a></li>
+          <li><a href="https://oyc.yale.edu/death/phil-176" target="_blank" rel="noreferrer">Yale Open Courses: Death</a></li>
+        </ul>
+        <p class="footer-note">这一页是系统框架，不是完整学术史。后续可以把任一人物扩展成单独课程，或者按伦理学、认识论、政治哲学、科学哲学、AI伦理等主题重排。</p>
+      </section>
+    </main>
+    <script src="../assets/philosophy-data.js"></script>
+    <script src="../assets/timeline.js"></script>
+  </body>
+</html>

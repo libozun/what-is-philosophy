@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>哲学问题地图：从大问题进入哲学</title>
+    <link rel="stylesheet" href="../assets/course.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Philosophy Framework 0003</p>
+          <h1>哲学问题地图：从大问题进入哲学</h1>
+          <p class="lead">这一页不按人物排，而按“大问题”重排。每个问题都给出核心问法、概念张力、答案谱系、关键反例、检验方式、现实用法和阅读路径。目标是先建立判断框架，再回头读人物和原典。</p>
+        </div>
+        <aside class="hero-panel">
+          <h2>读图顺序</h2>
+          <ol>
+            <li>先选一个真实困扰你的问题。</li>
+            <li>看它内部有哪些概念张力。</li>
+            <li>比较不同哲学家的答案谱系。</li>
+            <li>用反例和思想实验逼近边界。</li>
+          </ol>
+        </aside>
+      </header>
+
+      <section class="section" aria-labelledby="lens-title">
+        <h2 id="lens-title">三步读法</h2>
+        <div class="map-grid" data-problem-lenses></div>
+      </section>
+
+      <section class="section" aria-labelledby="problem-title">
+        <h2 id="problem-title">哲学大问题地图</h2>
+        <div class="controls" aria-label="问题地图筛选">
+          <input class="search" data-problem-search type="search" placeholder="搜索问题、概念、人物或现实用法">
+          <div class="filter-row">
+            <span class="count-pill" data-problem-count>0 / 0 个问题</span>
+            <button class="filter-button is-active" type="button" data-problem-filter="all">全部</button>
+            <button class="filter-button" type="button" data-problem-filter="metaphysics">存在</button>
+            <button class="filter-button" type="button" data-problem-filter="epistemology">知识</button>
+            <button class="filter-button" type="button" data-problem-filter="mind">自我</button>
+            <button class="filter-button" type="button" data-problem-filter="ethics">道德</button>
+            <button class="filter-button" type="button" data-problem-filter="politics">政治</button>
+            <button class="filter-button" type="button" data-problem-filter="language">语言</button>
+            <button class="filter-button" type="button" data-problem-filter="modernity">现代性</button>
+            <button class="filter-button" type="button" data-problem-filter="future">技术</button>
+          </div>
+        </div>
+        <div class="problem-map" data-problem-root></div>
+      </section>
+
+      <section class="section" aria-labelledby="practice-title">
+        <h2 id="practice-title">一页纸练习</h2>
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th>字段</th>
+              <th>你要写什么</th>
+              <th>检查标准</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>问题</td>
+              <td>把一个困惑压缩成一句可讨论的问题。</td>
+              <td>它不是情绪宣泄，也不是空泛主题。</td>
+            </tr>
+            <tr>
+              <td>概念</td>
+              <td>列出 3-5 个关键词，并写出你的定义。</td>
+              <td>定义能排除误解，能用于具体案例。</td>
+            </tr>
+            <tr>
+              <td>张力</td>
+              <td>写出这个问题内部最难调和的冲突。</td>
+              <td>至少包含两种有道理但互相拉扯的价值。</td>
+            </tr>
+            <tr>
+              <td>谱系</td>
+              <td>列出两到三种哲学答案，并说明差别。</td>
+              <td>不是人物罗列，而是答案类型对比。</td>
+            </tr>
+            <tr>
+              <td>检验</td>
+              <td>构造反例、归谬、类比或思想实验。</td>
+              <td>能逼出理论边界，而不是只表达喜好。</td>
+            </tr>
+            <tr>
+              <td>行动</td>
+              <td>写出这个问题对现实判断的启发。</td>
+              <td>能落到一个工作、投资、组织或人生选择场景。</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">主要来源</h2>
+        <ul class="sources">
+          <li><a href="https://github.com/HussainAther/awesome-philosophy" target="_blank" rel="noreferrer">HussainAther/awesome-philosophy</a></li>
+          <li><a href="https://plato.stanford.edu/" target="_blank" rel="noreferrer">Stanford Encyclopedia of Philosophy</a></li>
+          <li><a href="https://iep.utm.edu/" target="_blank" rel="noreferrer">Internet Encyclopedia of Philosophy</a></li>
+          <li><a href="https://oyc.yale.edu/philosophy/phil-181" target="_blank" rel="noreferrer">Yale Open Courses: Philosophy and the Science of Human Nature</a></li>
+          <li><a href="https://oyc.yale.edu/political-science/plsc-114" target="_blank" rel="noreferrer">Yale Open Courses: Introduction to Political Philosophy</a></li>
+          <li><a href="https://oyc.yale.edu/death/phil-176" target="_blank" rel="noreferrer">Yale Open Courses: Death</a></li>
+        </ul>
+        <p class="footer-note">这张问题地图是进入哲学的第一层导航。后续每个问题都可以扩展成一课：概念史、经典文本、争论图谱和现实案例。</p>
+      </section>
+    </main>
+    <script src="../assets/philosophy-data.js"></script>
+    <script src="../assets/problem-map-data.js"></script>
+    <script src="../assets/problem-map.js"></script>
+  </body>
+</html>

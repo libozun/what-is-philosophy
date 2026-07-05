@@ -1,0 +1,19 @@
+.DS_Store
+._*
+
+# Local/editor state
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local generated files
+*.log
+tmp/
+dist/
+build/
